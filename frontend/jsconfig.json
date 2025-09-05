@@ -1,0 +1,13 @@
+{
+    "compilerOptions": {
+        "paths": {
+            "@/*": [
+                "./src/*"
+            ]
+        }
+    },
+    "exclude": [
+        "../../../../../../Library/Mobile Documents/.Trash/repo111/frontend/node_modules",
+        "dist"
+    ]
+}

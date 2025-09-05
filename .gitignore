@@ -1,0 +1,68 @@
+# MariaDB Datenbankordner
+mariadb-data/
+
+# Maven spezifisch
+target/
+!**/src/main/**/target/
+!**/src/test/**/target/
+.mvn/
+!mvnw
+!mvnw.cmd
+
+### IDE spezifisch ###
+# Spring Tools Suite (STS)
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+
+# IntelliJ IDEA
+.idea
+*.iws
+*.iml
+*.ipr
+
+# NetBeans
+nbproject/private/
+nbbuild/
+dist/
+nbdist/
+.nb-gradle/
+build/
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+# VS Code
+.vscode/
+
+### Node.js spezifisch ###
+node_modules/
+dist/
+
+# Lokale Umgebungsvariablen
+.env.local
+.env.*.local
+
+### Log Dateien ###
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Temporäre Dateien
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+.DS_Store
+Thumbs.db
+desktop.ini
+.Trash/
+
+### Docker ###
+docker-compose.override.yml
+*.pid
